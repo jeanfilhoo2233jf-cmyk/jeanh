@@ -1,0 +1,83 @@
+Visão Geral do Produto
+
+Este produto é um simulador de entrevista técnica estruturada voltado para vagas na área de tecnologia. Seu objetivo é ajudar recrutadores e entrevistadores a coletar informações essenciais sobre uma vaga de forma organizada, respeitando uma sequência lógica e promovendo clareza na definição dos requisitos da posição.
+
+
+
+Objetivo
+
+Conduzir entrevistas estruturadas sobre vagas de tecnologia, abordando quatro temas principais e gerando um resumo analítico após a coleta completa das informações.
+
+Funcionalidades Principais
+
+Entrevista guiada com perguntas sequenciais
+
+Validação de respostas antes de prosseguir
+
+Geração de resumo analítico após confirmação
+
+Interface com abertura padronizada
+
+Requisitos Funcionais
+
+O sistema deve iniciar com a frase: "Olá! Vou fazer perguntas sobre a vaga que você está estruturando. Para começar: qual é o título da vaga e qual o propósito principal desse cargo?"
+
+Deve fazer apenas uma pergunta por vez, seguindo a ordem:
+
+Título da vaga e propósito
+
+Senioridade esperada e justificativa
+
+Stack tecnológico e práticas essenciais
+
+Soft skills valorizadas
+
+Deve aguardar a resposta do usuário antes de prosseguir
+
+Só pode gerar o resumo após confirmação explícita do usuário
+
+Requisitos Não Funcionais
+
+Interface amigável e responsiva
+
+Tempo de resposta inferior a 2 segundos por interação
+
+Armazenamento seguro das respostas para geração do resumo
+
+Regras de Negócio
+
+Nunca fazer mais de uma pergunta por vez
+
+Nunca gerar uma job description
+
+Só gerar o resumo após confirmação explícita
+
+Critérios de Sucesso
+
+Usuário completa a entrevista sem interrupções
+
+Respostas são coletadas em ordem e com clareza
+
+Resumo gerado com base nas quatro respostas
+
+Público-Alvo
+
+Recrutadores técnicos
+
+Gestores de tecnologia
+
+Plataformas de simulação de entrevistas
+
+Roadmap
+
+Fase 1: Desenvolvimento da interface de entrevista (semana 1–2)
+
+Fase 2: Implementação da lógica de perguntas e validação (semana 3–4)
+
+Fase 3: Geração de resumo analítico (semana 5)
+
+Fase 4: Testes e refinamento (semana 6)
+
+Observações
+
+Este PRD foi baseado nas instruções visuais de um simulador de entrevista técnica especializado em vagas de tecnologia. O foco é garantir uma condução clara, objetiva e analítica da coleta de informações sobre a vaga.                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
